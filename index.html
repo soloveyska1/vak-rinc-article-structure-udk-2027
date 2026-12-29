@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Статья ВАК / РИНЦ, подбор УДК, аспирантский реферат и автореферат — чек-лист 2027</title>
+  <meta name="description" content="Интерактивный чек-лист IMRAD для научной статьи ВАК и РИНЦ, справочник кодов УДК и шифров ВАК 2027, структура аспирантского реферата и автореферата диссертации.">
+  <style>
+    :root { --bg: #f8f7f4; --card: #fff; --ink: #18181b; --muted: #52525b; --line: #e4e4e7; --accent: #9a3412; --blue: #1d4ed8; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; margin-bottom: 26px; }
+    .pill { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--accent); background: #ffedd5; padding: 4px 10px; border-radius: 999px; }
+    h1 { font-size: clamp(26px, 4vw, 37px); line-height: 1.18; margin: 12px 0; }
+    .lead { color: var(--muted); font-size: 17px; max-width: 780px; margin: 0 0 18px; }
+    .row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 10px 16px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 14px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn.blue { background: var(--blue); color: #fff; border-color: var(--blue); }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; margin-bottom: 20px; }
+    h2 { font-size: 21px; margin: 0 0 12px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+    th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+    th { font-size: 12px; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+    .check-item { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--line); }
+    .check-item:last-child { border-bottom: 0; }
+    .score { font-weight: 700; color: var(--accent); font-size: 16px; margin-top: 12px; }
+    footer { margin-top: 36px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    footer a { color: var(--blue); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <span class="pill">ВАК · РИНЦ · Аспирантура · 2027</span>
+      <h1>Научная статья ВАК/РИНЦ, подбор УДК и аспирантский реферат</h1>
+      <p class="lead">Интерактивный чек-лист готовности статьи по стандарту IMRAD, таблица актуальных кодов УДК и шифров специальностей ВАК (2027) и бесплатные шаблоны Word.</p>
+      <div class="row">
+        <a class="btn primary" href="https://akademsalon.ru/podbor-udk-dlya-stati-onlayn.html" target="_blank" rel="noopener">Подобрать УДК онлайн →</a>
+        <a class="btn blue" href="https://akademsalon.ru/templates/shablon-nauchnoy-stati-rinc-vak-2027.docx">Скачать шаблон статьи Word (.docx)</a>
+        <a class="btn" href="https://t.me/academic_saloon_bot?start=gh_vak" target="_blank" rel="noopener">Проверить .docx в боте</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Интерактивный чек-лист готовности статьи ВАК / РИНЦ</h2>
+      <div id="checks">
+        <label class="check-item"><input type="checkbox"><span>Проверена категория журнала в Перечне ВАК (К1/К2/К3) под нужный шифр специальности</span></label>
+        <label class="check-item"><input type="checkbox"><span>Подобран точный индекс УДК (и ГРНТИ при требовании редакции)</span></label>
+        <label class="check-item"><input type="checkbox"><span>Аннотация 150–250 слов содержит цель, методы, ключевой результат и научную новизну (RU + EN)</span></label>
+        <label class="check-item"><input type="checkbox"><span>Ключевые слова (5–10 терминов) не дублируют дословно заголовок</span></label>
+        <label class="check-item"><input type="checkbox"><span>Есть блок «Материалы и методы» с описанием выборки / критериев анализа (SPSS, JASP, расчёты)</span></label>
+        <label class="check-item"><input type="checkbox"><span>В списке литературы 12–25 актуальных источников по ГОСТ Р 7.0.100–2018 + блок References</span></label>
+        <label class="check-item"><input type="checkbox"><span>Оригинальность в Антиплагиат.ВУЗ ≥ 80–85% без метки «Сгенерированный текст»</span></label>
+        <label class="check-item"><input type="checkbox"><span>Сквозные ссылки [1]…[N] совпадают с нумерацией списка литературы</span></label>
+      </div>
+      <div class="score" id="score">Выполнено: 0 из 8 пунктов</div>
+    </section>
+
+    <section class="card">
+      <h2>Основные направления, коды УДК и шифры ВАК</h2>
+      <table>
+        <thead><tr><th>Отрасль</th><th>Базовый УДК</th><th>Шифры ВАК</th><th>Профильный разбор</th></tr></thead>
+        <tbody>
+          <tr><td>Экономика и финансы</td><td><code>330</code>, <code>336</code>, <code>338.2</code></td><td>5.2.3, 5.2.4, 5.2.6</td><td><a href="https://akademsalon.ru/statya-vak-ekonomika-i-menedzhment.html" target="_blank" rel="noopener">Экономика и менеджмент →</a></td></tr>
+          <tr><td>Юриспруденция</td><td><code>340</code>, <code>342</code>, <code>343</code>, <code>347</code></td><td>5.1.1 – 5.1.5</td><td><a href="https://akademsalon.ru/statya-vak-yurisprudenciya.html" target="_blank" rel="noopener">Юриспруденция →</a></td></tr>
+          <tr><td>Психология и педагогика</td><td><code>159.9</code>, <code>316.6</code>, <code>378</code></td><td>5.3.1, 5.3.4, 5.8.1, 5.8.7</td><td><a href="https://akademsalon.ru/statya-vak-psihologiya-i-pedagogika.html" target="_blank" rel="noopener">Психология и педагогика →</a></td></tr>
+          <tr><td>Информатика и ИТ</td><td><code>004.4</code>, <code>004.8</code>, <code>004.9</code></td><td>2.3.1, 2.3.5, 2.3.8</td><td><a href="https://akademsalon.ru/statya-vak-informatika-i-it.html" target="_blank" rel="noopener">Информатика и ИТ →</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Для аспирантов и соискателей</h2>
+      <div class="row">
+        <a class="btn" href="https://akademsalon.ru/aspirantskiy-referat.html" target="_blank" rel="noopener">Аспирантский реферат →</a>
+        <a class="btn" href="https://akademsalon.ru/avtoreferat-dissertacii.html" target="_blank" rel="noopener">Автореферат диссертации →</a>
+        <a class="btn" href="https://akademsalon.ru/dissertaciya-po-psihologii-i-pedagogike.html" target="_blank" rel="noopener">Диссертация по психологии и педагогике →</a>
+        <a class="btn" href="https://akademsalon.ru/statisticheskiy-analiz-dannyh-spss-jasp.html" target="_blank" rel="noopener">Анализ данных SPSS / JASP →</a>
+        <a class="btn" href="https://akademsalon.ru/statya-dlya-konferencii-rinc.html" target="_blank" rel="noopener">Статья для конференции РИНЦ →</a>
+      </div>
+    </section>
+
+    <footer>
+      Открытый справочник <a href="https://akademsalon.ru/" target="_blank" rel="noopener">Академический Салон</a> · Репозиторий на <a href="https://github.com/soloveyska1/vak-rinc-article-structure-udk-2027" target="_blank" rel="noopener">GitHub</a>
+    </footer>
+  </div>
+  <script>
+    const boxes = Array.from(document.querySelectorAll('#checks input[type=checkbox]'));
+    const score = document.getElementById('score');
+    function upd() {
+      const n = boxes.filter(b => b.checked).length;
+      score.textContent = `Выполнено: ${n} из ${boxes.length} пунктов` + (n === boxes.length ? ' — статья готова к подаче!' : '');
+    }
+    boxes.forEach(b => b.addEventListener('change', upd));
+  </script>
+</body>
+</html>
